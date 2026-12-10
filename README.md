@@ -13,7 +13,7 @@
 ![Supabase badge](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=green)
 
 ### 💡 Main projects
-- #### <a href='https://github.com/KP1709/ScrabbleWordCalculator'>Scrabble Word Calculator</a> - A Scrabble tool to help check if a word is valid and to calculate the word's score
+- #### <a href='https://github.com/KP1709/ScrabbleScoreCalculator'>Scrabble Score Calculator</a> - A Scrabble tool to help check if a word is valid and to calculate the word's score
 - #### <a href='https://github.com/KP1709/WorldCityTimezoneSearchV2'> Word City Timezone Search Version 2</a> - Search for cities across the world to find out their current date and time
 - #### <a href='https://github.com/KP1709/CaesarCipherTool'>Caesar Cipher Tool</a> - Convert plain text into ciphered text
 - #### <a href='https://github.com/KP1709/TranscriptionTool'>Transcription Tool</a> - Experimenting with Speechmatics live transcription service
