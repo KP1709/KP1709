@@ -1,6 +1,6 @@
 # Hi there, I'm Kareena ✌🏼
 
-## Frontend Developer | Three-time hair donor | Passionate about creating digital tools
+## Frontend Developer | Passionate about creating digital tools | Three-time hair donor
 
 ### 🛠️ Main tools and languages
 ![React badge](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) 
